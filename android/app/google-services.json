@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "311873841287",
+    "project_id": "d202-love-drama-short-reels",
+    "storage_bucket": "d202-love-drama-short-reels.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:311873841287:android:f17240c2b1771e7f16b022",
+        "android_client_info": {
+          "package_name": "com.shortdrama.shortreel.lovereels"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzLzdGYSCXdas1oyrltz5YXGQJud83GHg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
